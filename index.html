@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Sport City</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/boxicons/2.1.0/css/boxicons.min.css">
+</head>
+
+<body>
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo-link"><span>Sport</span> City</a>
+            <nav class="navigation" id="navigation">
+                <a href="#" class="link">Home</a>
+                <a href="#" class="link">Our Story</a>
+                <a href="#" class="link">Locations</a>
+                <a href="#" class="link">Community</a>
+                <a href="#" class="link">Contact Us</a>
+                <span class="icon" id="close"><i class='bx bx-x'></i></span>
+
+            </nav>
+            <div class="controls">
+                <button class="btn-promo">1 Free Month</button>
+                <button class="btn-signup">Sign up</button>
+                <span class="icon" id="menu"><i class='bx bx-menu'></i></span>
+            </div>
+        </div>
+
+    </header>
+
+    <section class="section home" id="home">
+        <div class="container">
+            <div class="items">
+                <div class="item">
+                    <h1 class="title">
+                        <strong>Best</strong> Time and Location to Training as <strong>Pro Footaball</strong>
+                    </h1>
+                    <div class="desc">
+                        <p>
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt, a.
+                        </p>
+                        <p>
+                            Velit non facere sit aut quasi dolor at molestiae voluptate, sed maiores officiis sunt quod
+                            impedit?
+                        </p>
+                    </div>
+                    <div class="buttons">
+                        <button class="btn-promo">1 Free Month</button>
+                        <button class="btn-subscribe">Subscribe</button>
+                    </div>
+                </div>
+                <div class="item-image">
+                    <img src="./images/hero.png" alt="" srcset="">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const btn_menu = document.getElementById('menu')
+        const btn_close = document.getElementById('close')
+        const navigation = document.getElementById('navigation')
+        btn_menu.addEventListener('click', () => {
+            navigation.classList.add('active')
+        })
+        btn_close.addEventListener('click', () => {
+            navigation.classList.remove('active')
+        })
+    </script>
+</body>
+
+</html>
